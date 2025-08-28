@@ -83,7 +83,7 @@ public class Ejercicio13 {
 
         // Ingresa el nombre de los jugadores por consola
         for (int i = 0; i < jugadores.length; i++) {
-            jugadores[i] = pedirTextoPorConsola(entrada, "Ingresa tu nombre, jugador " + i+1);
+            jugadores[i] = pedirTextoPorConsola(entrada, "Ingresa tu nombre, jugador " + (i+1));
         }
 
         // Si el puntaje se igualó o superó se termina el juego
@@ -223,7 +223,7 @@ public class Ejercicio13 {
             palabraOculta += "_";
         }
 
-        return palabra;
+        return palabraOculta;
     }
 
     // Verifica si la palabra del usuario es la misma que la palabra a adivinar
